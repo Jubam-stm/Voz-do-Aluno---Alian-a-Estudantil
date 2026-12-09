@@ -2749,3 +2749,59 @@ header nav {
 
 
 }
+
+@media(max-width:390px) {
+       /* RODAPE */
+    .rodape {
+        padding: 30px 12px 24px;
+    }
+.rodape-conteudo {
+        grid-template-columns: 1fr;
+        column-gap: 0;
+        row-gap: 12px;
+    }
+.rodape-identidade {
+        grid-column: auto;
+        min-width: 0;
+    }
+.rodape-logo-escola {
+        gap: 8px;
+        max-width: 100%;
+    }
+.rodape-logo-escola svg {
+        width: 75px;
+    }
+.rodape-logo-escola > span {
+        font-size: 12px;
+        min-width: 0;
+    }
+.rodape-logo-escola > span span {
+        white-space: normal;
+    }
+.rodape-navegacao,
+    .rodape-redes {
+        padding-left: 0;
+        border-left: none;
+    }
+.rodape-inferior {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 6px;
+    }
+
+    .rodape-navegacao,
+    .rodape-redes {
+        padding-left: 0;
+        border-left: none;
+    }
+
+    .rodape-inferior {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 6px;
+    }
+
+
+}
