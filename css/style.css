@@ -2753,12 +2753,12 @@ header nav {
 @media(max-width:390px) {
        /* RODAPE */
     .rodape {
-        padding: 30px 12px 24px;
+        padding: 35px 16px 28px;
     }
 .rodape-conteudo {
         grid-template-columns: 1fr;
         column-gap: 0;
-        row-gap: 12px;
+        row-gap: 8px;
     }
 .rodape-identidade {
         grid-column: auto;
@@ -2769,10 +2769,10 @@ header nav {
         max-width: 100%;
     }
 .rodape-logo-escola svg {
-        width: 75px;
+        width: 65px;
     }
 .rodape-logo-escola > span {
-        font-size: 12px;
+        font-size: 10px;
         min-width: 0;
     }
 .rodape-logo-escola > span span {
@@ -2787,7 +2787,7 @@ header nav {
         flex-direction: column;
         align-items: center;
         text-align: center;
-        gap: 6px;
+        gap: 4px;
     }
 
     .rodape-navegacao,
@@ -2800,7 +2800,7 @@ header nav {
         flex-direction: column;
         align-items: center;
         text-align: center;
-        gap: 6px;
+        gap: 4px;
     }
 
 
